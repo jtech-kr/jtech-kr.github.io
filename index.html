@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>제이테크 JTECH</title>
+<meta name="description" content="제이테크는 대구의 AI 소프트웨어 회사입니다. 앱 개발, 마케팅, 산업용 결함 분석 프로그램 개발을 합니다.">
+<meta name="theme-color" content="#06182a"><link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="hero" id="top">
+ <div class="room" aria-hidden="true"></div>
+ <canvas class="robot" id="robot" width="800" height="960" role="img" aria-label="빛나는 점 구체를 바라보는 AI 로봇"></canvas>
+ <canvas class="core" id="core" aria-hidden="true"></canvas>
+ <nav class="in bar" aria-label="메뉴"><a class="logo" href="#top"><svg viewBox="0 0 28 30" fill="none" aria-hidden="true"><path d="M22 1v16a8.500 8.500 0 0 1-17 0v-2" stroke="#fff" stroke-width="6"/><circle cx="5" cy="7" r="3.400" fill="#35e6ff"/></svg>JTECH</a>
+  <a href="#app">App</a><a href="#marketing">Marketing</a><a href="#industry">Industrial</a><a class="ask" href="#contact">문의</a></nav>
+ <div class="in say">
+  <h1 id="lines"><button type="button" aria-pressed="false">AI로 앱을 만들고</button><button type="button" aria-pressed="false">브랜드를 알리고</button><button type="button" aria-pressed="false">결함을 찾아냅니다</button></h1>
+  <p id="about">제이테크는 대구의 AI 소프트웨어 회사입니다. 휴대폰 앱부터 마케팅, 공장의 검사 프로그램까지 직접 만듭니다.</p>
+  <div class="go"><a class="btn" id="more" href="#app">앱 개발 보기</a><button class="stop" id="stop" type="button" aria-label="움직임 멈추기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12"/></svg></button></div>
+ </div>
+</header>
+<main>
+<section class="apps" id="app"><div class="in">
+ <div class="head"><h2 lang="en"><b>App</b> <span>Development</span></h2><div class="panel"><p class="big">필요한 앱을 주문 제작합니다</p><p>가게와 회사에서 손으로 하던 일을 말씀해 주세요. 처음부터 출시까지 한 곳에서 합니다. 아래는 지금 직접 만들고 있는 앱입니다.</p><ul class="flow"><li>기획</li><li>화면</li><li>서버</li><li>스토어 출시</li></ul></div></div>
+ <div class="goods">
+  <article><div class="pic"><img src="safeconnect-home.webp" alt="세이프커넥트 첫 화면" loading="lazy"></div><div><h3>세이프커넥트</h3><p>숙소와 카페의 와이파이를 점검하고, 카메라로 의심되는 기기를 찾는 것을 돕습니다.</p><p class="now">안드로이드 출시 준비 중</p></div></article>
+  <article class="dark"><div class="pic"><img src="reply.webp" alt="컴플레인 마스터가 답글 두 가지를 쓴 화면" loading="lazy"></div><div><h3>컴플레인 마스터</h3><p>배달앱 리뷰와 컴플레인을 넣으면 사장님을 대신해 AI가 답글 두 가지를 씁니다.</p><p class="now">안드로이드와 윈도우용 개발 중</p></div></article>
+ </div></div></section>
+<section class="mkt" id="marketing"><div class="in">
+ <div class="head"><h2 lang="en"><b>Marketing</b></h2><div class="panel"><p class="big">채널을 직접 운영하며 얻은 경험으로 알립니다</p><p>네 가지 채널의 계정을 직접 운영하고 있습니다. 채널 운영을 돕는 자동화 시스템도 함께 개발하고 있습니다.</p><ul class="tags"><li>스레드</li><li>인스타그램</li><li>유튜브 쇼츠</li><li>네이버 블로그</li></ul></div></div>
+ <ul class="chan">
+  <li><img src="ch-sake.webp" alt="" loading="lazy"><h3>사케노트</h3><p>사케를 쉽게 소개하는 채널</p></li>
+  <li><img src="ch-tomaru.webp" alt="" loading="lazy"><h3>토마루마에</h3><p>일본어로 운영하는 여행 숙소 안전 채널</p></li>
+  <li><img src="ch-trend.webp" alt="" loading="lazy"><h3>트렌드AI봇</h3><p>AI 활용법을 알리는 채널</p></li>
+ </ul></div></section>
+<section class="ind" id="industry"><div class="in">
+ <div class="head"><h2 lang="en"><b>Industrial</b> <span>Software</span></h2><div class="panel"><p class="big">현장에 직접 가서 보고, 맞춤으로 만듭니다</p><p>공장마다 설비와 검사 기준이 다릅니다. 현장에서 작업을 직접 보고 체험한 뒤, 고객에게 필요한 기능으로 프로그램을 제작합니다.</p></div></div>
+ <div class="work"><ol><li><strong>현장 방문</strong>설비와 작업 순서를 직접 보고 체험합니다.</li><li><strong>필요한 기능 정리</strong>작업자와 관리자의 의견을 듣고 함께 정합니다.</li><li><strong>맞춤 제작</strong>현장 데이터에 맞춰 만들고 설치합니다.</li></ol>
+ <figure class="line"><canvas id="film" role="img" aria-label="움직이는 필름에서 이물, 핀홀, 주름, 얼룩을 찾아 표시하는 시연 화면"></canvas><ul class="count" id="count" aria-hidden="true"></ul><figcaption>표면 결함 분석 프로그램. 시연용 화면이며 실제 고객 데이터가 아닙니다.</figcaption></figure></div>
+</div></section>
+<section class="end" id="contact"><img src="robot-close.webp" alt="" loading="lazy"><div class="in"><div><h2>만들고 싶은 것을<br>메일로 알려 주세요</h2><a class="mail" href="mailto:jtech.co.kr@gmail.com">jtech.co.kr@gmail.com</a></div></div></section>
+</main>
+<footer><div class="in"><div><strong>제이테크 (JTECH)</strong><address>대표 제충모<br>대구광역시 달서구 감삼남길 9, 3층 3094호<br>사업자등록번호 776-21-02283<br>통신판매업 신고번호 2026-대구달서-1478</address></div>
+ <ul><li><a href="#app">App Development</a></li><li><a href="#marketing">Marketing</a></li><li><a href="#industry">Industrial Software</a></li></ul></div></footer>
+<script src="main.js"></script>
+</body></html>
